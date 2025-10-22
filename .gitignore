@@ -1,0 +1,14 @@
+# --- Python / Backend ---
+/backend/.env
+/backend/__pycache__/
+/backend/venv/
+/backend/uploads/
+/backend/embeddings/
+
+# --- Common Frontend ---
+/frontend/node_modules/
+/frontend/dist/
+/frontend/build/
+
+# --- OS Files ---
+.DS_Store

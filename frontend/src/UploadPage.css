@@ -1,0 +1,160 @@
+.upload-container {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 30px 60px;
+  background-color: var(--bg-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+}
+
+.upload-container h2 {
+  margin-bottom: 20px;
+  color: var(--accent-color);
+  font-size: 24px;
+}
+
+.uploaded-list {
+  width: 100%;
+  max-width: 1000px;
+  margin-bottom: 30px;
+}
+
+.uploaded-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.uploaded-list li {
+  background-color: var(--input-bg);
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: var(--text-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--border-color);
+}
+
+.delete-btn {
+  background: var(--logout-bg);
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: var(--logout-hover);
+}
+
+.empty {
+  color: #888;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.small-drop {
+  
+display: flex;
+  justify-content: center;
+  align-items: center; 
+  border: 2px dashed var(--accent-color);
+  background-color: var(--navbar-bg);
+  color: #777;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 1000px;
+  height: 100px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.file-label {
+  color: var(--accent-color);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.file-input {
+  display: none;
+}
+
+.file-list {
+  width: 100%;
+  max-width: 800px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.file-list h4 {
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.file-list li {
+  margin-bottom: 10px;
+  font-size: 15px;
+  background-color: var(--input-bg);
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.progress-bar {
+  height: 8px;
+  background: #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.progress {
+  height: 100%;
+  background: var(--accent-color);
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.upload-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: var(--accent-color);
+  color: var(--button-active-color);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.upload-button:hover {
+  background-color: var(--button-hover-bg);
+  color: var(--text-color);
+}
+
+.upload-button:disabled {
+  background-color: #bbb;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 20px;
+  color: #25a55a;
+  font-weight: bold;
+}

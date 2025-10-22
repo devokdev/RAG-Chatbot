@@ -1,0 +1,254 @@
+/* Theme Variables */
+:root {
+  --bg-color: #1e1e1e;
+  --navbar-bg: #2a2a2a;
+  --border-color: #3a3a3a;
+  --text-color: #e6e3df;
+  --accent-color: #d5c4a1;
+  --button-bg: #2c2a28;
+  --button-hover-bg: #3a3836;
+  --button-active-bg: #d5c4a1;
+  --button-active-color: #1e1e1e;
+  --logout-bg: #8b3a3a;
+  --logout-hover: #a94444;
+  --modal-bg: #2a2a2a;
+  --input-bg: #33312f;
+  --scrollbar-thumb: #555;
+  --scrollbar-track: #1e1e1e;
+  --footer-color: #999;
+  --user-bubble-bg: #3c3a36;
+  --bot-bubble-bg: #2a2a2a;
+}
+
+/* Light Theme Overrides */
+body.light-theme {
+  --bg-color: #f9f7f4;
+  --navbar-bg: #fffefc;
+  --border-color: #e1ddd5;
+  --text-color: #1c1c1c;
+  --accent-color: #5c4d3d;
+  --button-bg: #e5e1db;
+  --button-hover-bg: #ddd7cf;
+  --button-active-bg: #5c4d3d;
+  --button-active-color: #fff;
+  --logout-bg: #d94c4c;
+  --logout-hover: #aa3333;
+  --modal-bg: #ffffff;
+  --input-bg: #f1eee8;
+  --scrollbar-thumb: #ccc;
+  --scrollbar-track: #f9f7f4;
+  --footer-color: #555;
+  --user-bubble-bg: #e9e4db;
+  --bot-bubble-bg: #fbf9f4;
+}
+
+/* Base styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+body::-webkit-scrollbar {
+  width: 10px;
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  border-radius: 10px;
+  border: 2px solid var(--scrollbar-track);
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background-color: #888;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.navbar {
+  background-color: var(--navbar-bg);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--accent-color);
+}
+
+.nav-buttons button {
+  margin-left: 1rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  min-width: 100px;
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nav-buttons button:hover {
+  background-color: var(--button-hover-bg);
+}
+
+.nav-buttons .active {
+  background-color: var(--button-active-bg);
+  color: var(--button-active-color);
+}
+
+.page-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.logout-button {
+  background-color: var(--logout-bg);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: var(--logout-hover);
+}
+
+/* Modal Styles */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: var(--modal-bg);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+.modal-content h3 {
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.modal-content input {
+  margin-bottom: 1rem;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+}
+
+.modal-content input:focus {
+  outline: none;
+  border: 1px solid var(--accent-color);
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-buttons button {
+  padding: 0.5rem 1rem;
+  background-color: var(--accent-color);
+  border: none;
+  border-radius: 6px;
+  color: var(--button-active-color);
+  cursor: pointer;
+}
+
+.modal-buttons button:last-child {
+  background-color: var(--button-hover-bg);
+  color: var(--text-color);
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-icon {
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+  filter: brightness(1.2);
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--accent-color);
+  font-family: "Segoe UI", sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.footer-disclaimer {
+  color: var(--footer-color);
+  text-align: center;
+  font-size: 12px;
+  padding: 12px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.footer-disclaimer p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Theme Toggle Button */
+.theme-toggle-btn {
+  position: fixed;
+  bottom: 60px;
+  right: 20px;
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 999;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+  background-color: var(--button-hover-bg);
+}
